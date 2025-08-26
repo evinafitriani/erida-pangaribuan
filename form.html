@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Penitipan - Pet Hotel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Logo Kucing"/>
+      <h2>🐾 Pet Hotel</h2>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="beranda.html">Beranda</a></li>
+        <li><a href="harga.html">Harga/Kandang</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+        <li><a href="form.html">Formulir</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Formulir Penitipan Hewan</h2>
+    <form>
+      <label>Nama Pemilik:</label>
+      <input type="text" name="nama_pemilik" required />
+
+      <label>Nama Hewan:</label>
+      <input type="text" name="nama_hewan" required />
+
+      <label>Jenis Hewan:</label>
+      <select name="jenis_hewan" required>
+        <option value="">-- Pilih --</option>
+        <option value="Kucing">Kucing</option>
+        <option value="Anjing">Anjing</option>
+        <option value="Burung">Burung</option>
+      </select>
+
+      <label>Tanggal Titip:</label>
+      <input type="date" name="tanggal_titip" required />
+
+      <label>Tanggal Ambil:</label>
+      <input type="date" name="tanggal_ambil" required />
+
+      <label>Catatan Khusus:</label>
+      <textarea name="catatan_khusus" rows="3"></textarea>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>🐾 Pet Hotel - Tempat Nyaman untuk Sahabat Tersayang</p>
+    <p>&copy; 2025 Pet Hotel. Semua Hak Dilindungi.</p>
+  </footer>
+</body>
+</html>
